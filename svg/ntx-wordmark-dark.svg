@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 112" width="560" height="112" fill="none">
+  <title>NeuroTechX Wordmark (Dark Ink)</title>
+  <g transform="translate(64, 56)">
+    <polygon points="54,0 27,-46.8 -27,-46.8 -54,0 -27,46.8 27,46.8" stroke="#1D2229" stroke-width="10.5" stroke-linejoin="miter"/>
+    <polygon points="-33,0 -16.5,-28.5 0,0 16.5,-28.5 33,0 16.5,28.5 0,0 -16.5,28.5" stroke="#0B6B70" stroke-width="9.2" stroke-linejoin="miter"/>
+  </g>
+  <text x="142" y="74" font-family="Inter, Public Sans, -apple-system, BlinkMacSystemFont, sans-serif" font-size="60" font-weight="900" letter-spacing="-2.4" fill="#1D2229">NeuroTech<tspan fill="#0B6B70">X</tspan></text>
+</svg>
