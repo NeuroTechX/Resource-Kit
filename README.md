@@ -19,6 +19,7 @@ Official logos, vector marks, color palettes, typography references, and present
 | **`NTX-*.png`** | Standalone root PNG marks & wordmarks (`NTX-Logo.png`, `NTX-Black.png`, `NTX-Blue.png`, `NTX-Logo-BlackSquare.png`, `NeuroTechX-Text.png`) | Quick slide/social embeds |
 | **`Font/`** | Classic display typefaces (`Aldrich`, `Orbitron`) | Legacy chapter lockups & eyebrows |
 | **`Backgrounds/`** | High-resolution network & neuron wallpapers (`1920x1080` / `2560x1600`) | Event banners & stream backdrops |
+| **`substack/`** | Newsletter branding for `neurotechx.substack.com`: square logo (`ntx-substack-logo`, 1024×1024), text-only header wordmark (`ntx-substack-wordmark-text`, 1344×256) and mark + text lockup (`ntx-substack-wordmark-lockup.png`), all on `#08090D` | Substack publication logo & header wordmark |
 
 ---
 
@@ -54,6 +55,10 @@ Full LaTeX macro reference in [`BRAND.md`](BRAND.md):
 ### 3. Classic Print Swatches (`color palette__with hex codes/`)
 
 `#23B2C6` (NTX Cyan) · `#000000` (Black) · `#2C2C2C` (Charcoal) · `#C4C4C4` (Silver) · `#FFFFFF` (White)
+
+### 4. Substack Newsletter (`neurotechx.substack.com`)
+
+The newsletter uses the Web System: background `#08090D`, accent `#22D3EE`, body font **Inter**. Assets in [`substack/`](substack/) are rendered from `svg/ntx-mark-light.svg` and the text of `svg/ntx-wordmark-light.svg` with `rsvg-convert`; the wordmark needs Inter installed (`brew install --cask font-inter`). Substack wants a square logo of at least 256×256 and a wide wordmark of at least 1344×256.
 
 ---
 
